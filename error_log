@@ -1,0 +1,6 @@
+[08-Oct-2024 18:48:25 UTC] PHP Warning:  Module "Phar" is already loaded in Unknown on line 0
+[08-Oct-2024 18:48:25 UTC] PHP Warning:  Module "mysqlnd" is already loaded in Unknown on line 0
+[08-Oct-2024 18:48:25 UTC] PHP Warning:  Module "mysqli" is already loaded in Unknown on line 0
+[09-Oct-2024 20:06:19 UTC] PHP Warning:  Module "Phar" is already loaded in Unknown on line 0
+[09-Oct-2024 20:06:19 UTC] PHP Warning:  Module "mysqlnd" is already loaded in Unknown on line 0
+[09-Oct-2024 20:06:19 UTC] PHP Warning:  Module "mysqli" is already loaded in Unknown on line 0
